@@ -1,5 +1,13 @@
 # Ariane Promo Builder
 
+> **Repositionnement en cours (ADR 001, `docs/adr/001-decision-support-not-creative-tool.md`)** :
+> cet outil devient un outil d'aide à la décision promotionnelle — identifier
+> les prestations candidates à une promotion à partir du CA, de la marge et
+> des objectifs de période — plutôt qu'un studio de génération visuelle. Le
+> pipeline cible est `server/analysis/` (Données → Analyse → Recommandations
+> → Décision & Export). La génération visuelle ci-dessous (client/, Puppeteer)
+> reste fonctionnelle mais devient secondaire, pas la finalité du produit.
+
 Internal PWA for Ariane Cosmetics (Fès, Morocco) — create luxury promotional visuals for Story/Reel/Post formats in under 2 minutes, directly from a phone browser.
 
 ## Stack

@@ -3,6 +3,7 @@ const cors = require('cors');
 const path = require('path');
 const configRouter = require('./routes/config');
 const exportRouter = require('./routes/export');
+const analysisRouter = require('./routes/analysis');
 const { initDb } = require('./db');
 
 const app = express();
@@ -19,6 +20,7 @@ app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 
 app.use('/api/config', configRouter);
 app.use('/api/export', exportRouter);
+app.use('/api/analysis', analysisRouter);
 
 // Serve client build in production
 const clientDist = path.join(__dirname, '../client/dist');
